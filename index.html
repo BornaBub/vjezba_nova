@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oprema za trening</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body><main>
+<header><h1>Oprema za trening</h1></header>
+<section><h2>Dodaj opremu</h2>
+<form id="obrazac" novalidate>
+<div><label for="naziv">Naziv</label><input id="naziv" required minlength="3" placeholder="Npr. Bučice" aria-describedby="naziv-greska"><small id="naziv-greska"></small></div>
+<div><label for="kategorija">Kategorija</label><select id="kategorija" required aria-describedby="kategorija-greska"><option value="">Odaberi kategoriju</option><option>Snaga</option><option>Kardio</option><option>Dodaci</option></select><small id="kategorija-greska"></small></div>
+<div><label for="cijena">Cijena (€)</label><input id="cijena" type="number" required min="0.01" max="10000" step="0.01" aria-describedby="cijena-greska"><small id="cijena-greska"></small></div>
+<button type="submit">Dodaj opremu</button>
+</form></section>
+<section><h2>Popis opreme</h2><div class="kontrole">
+<div><label for="pretraga">Pretraga</label><input id="pretraga" placeholder="Pretraži naziv"></div>
+<div><label for="filter">Kategorija</label><select id="filter"><option value="">Sve kategorije</option><option>Snaga</option><option>Kardio</option><option>Dodaci</option></select></div>
+<div><label for="sortiranje">Sortiranje</label><select id="sortiranje"><option value="naziv">Naziv A–Ž</option><option value="cijena">Cijena uzlazno</option><option value="cijenaDesc">Cijena silazno</option></select></div></div>
+<p id="brojac" aria-live="polite"></p><div id="popis"></div><p id="prazno" hidden>Nema zapisa koji odgovaraju odabiru.</p></section>
+</main></body></html>

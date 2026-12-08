@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+}
+section {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-top: 10px;
+}
+input, select, button {
+    padding: 5px;
+    margin-top: 5px;
+}
+button {
+    cursor: pointer;
+    margin-right: 5px;
+}
+small {
+    display: block;
+    color: red;
+}
+.neispravno {
+    border: 2px solid red;
+    background-color: #ffe5e5;
+}
+.stavka {
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.stavka h3 {
+    margin: 0;
+}
+.kupljeno {
+    background-color: #d9eed9;
+}
+.kupljeno h3 {
+    text-decoration: line-through;
+}
+.nekupljeno {
+    background-color: #eeeeee;
+}
